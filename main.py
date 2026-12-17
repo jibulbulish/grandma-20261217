@@ -1,5 +1,7 @@
 # SPDX-License-Identifier: MIT
 """Grandma's Funniest One-Liner: all caps, accidental oversharing."""
+# The joke: four hundred likes, then one very direct question.
+# The signature: sent from her iPad, whether she typed it or not.
 import os
 from pathlib import Path
 TEXT = (
